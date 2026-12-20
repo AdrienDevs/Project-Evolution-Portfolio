@@ -1,3 +1,6 @@
 <Solution>
   <Project Path="Milestone01_BasicConsole/Milestone01_BasicConsole.csproj" />
+  <Project Path="Milestone02_OOP/Milestone02_OOP.csproj" Id="6c0fc7cb-7781-460d-827c-e101d08d4500" />
+  <Project Path="Milestone03_LayeredConsole/Milestone03_LayeredConsole.csproj" Id="3aa08d7e-6240-4586-b96e-256be886e559" />
+  <Project Path="Milestone04_Database/Milestone04_Database.csproj" Id="8dd9f5ab-27b0-47d2-b875-aae474af9360" />
 </Solution>
